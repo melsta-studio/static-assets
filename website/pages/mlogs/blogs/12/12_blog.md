@@ -53,7 +53,7 @@ Products can resist sweat, but none make you immune to it. Heat, humidity, cryin
 7. **Lock it in.** Use a good fixing spray, ideally between layers and after the final one.\
    *Insider tip: We recommend a waterproof fixing spray. And remember setting spray ≠ fixing spray. Your MUA knows!*
 
-![A makeup artist spraying setting spray on a smiling bride seated in front of a ring light](https://raw.githubusercontent.com/melmua/static-assets/main/website/pages/mlogs/blogs/12/images/mlog12_img1.webp)
+![A makeup artist spraying setting spray on a smiling bride seated in front of a ring light](https://raw.githubusercontent.com/melmua/static-assets/preview-mlog12/website/pages/mlogs/blogs/12/images/mlog12_img1.webp)
 
 Credits - Kaushal MuA, Jaipur (wedding wire.in)
 
@@ -69,7 +69,7 @@ Credits - Kaushal MuA, Jaipur (wedding wire.in)
 - [x] :kit: Carry a touch-up kit: compact powder, lipstick and blotting sheets.
 - [x] :fan: Use a hand fan and keep your hands off your face.
 
-![Blotting sheets, compact powder, lipstick and a pink pouch on a marble surface](https://raw.githubusercontent.com/melmua/static-assets/main/website/pages/mlogs/blogs/12/images/mlog12_img2.jpg)
+![Blotting sheets, compact powder, lipstick and a pink pouch on a marble surface](https://raw.githubusercontent.com/melmua/static-assets/preview-mlog12/website/pages/mlogs/blogs/12/images/mlog12_img2.jpg)
 
 ## Do not let winter dryness ruin your makeup
 
