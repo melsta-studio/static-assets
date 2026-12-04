@@ -215,6 +215,31 @@
       },
       "excerpt": "Your comprehensive guide to sustainable and eco-friendly beauty products that don't compromise on quality.",
       "relatedPosts": ["6", "8"]
-    }
+    },
+
+    {
+      "id": "12",
+      "title": "’Tis the Season of Parties! Guide to Sweatproof Makeup for Sangeet, Reception or New Year’s Eve",
+      "thumbnailUrl": "https://raw.githubusercontent.com/melmua/static-assets/main/website/pages/mlogs/blogs/12/images/12_thumbnail.jpg",
+      "searchKeywords": [
+        "sweatproof makeup",
+        "party makeup",
+        "long-lasting makeup",
+        "sangeet makeup tips",
+        "how to make makeup last longer"
+      ],
+      "author": "Melsta Studio Editorial Desk",
+      "authorProfilePic": "https://raw.githubusercontent.com/melmua/static-assets/main/website/pages/mlogs/authors/sarah-johnson.avif",
+      "lastUpdatedAt": "2026-12-04T12:00:00Z",
+      "blogContent": "https://raw.githubusercontent.com/melmua/static-assets/main/website/pages/mlogs/blogs/12/12_blog.md",
+      "readingTime": 5,
+      "category": {
+        "main": "beauty-tutorials",
+        "sub": "Makeup Basics"
+      },
+      "excerpt": "Dancing for hours? Nine professional makeup artists share how to make party makeup last through a sangeet, reception or New Year's Eve, from skin prep to touch-ups.",
+      "layout": "editorial",
+      "slug": "guide-to-sweatproof-makeup-for-sangeet-reception-or-new-years-party"
+  }
   ]
 }
