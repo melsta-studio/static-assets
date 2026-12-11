@@ -1,222 +1,23 @@
 {
   "blogItems": [
     {
-      "id": "1",
-      "title": "10 Must-Have Summer Skincare Products",
-      "thumbnailUrl": "https://raw.githubusercontent.com/melmua/static-assets/main/website/pages/mlogs/blogs/1/images/1_thumbnail.avif",
-      "searchKeywords": ["skincare", "summer beauty", "sunscreen", "hydration"],
-      "author": "Melsta",
-      "authorProfilePic": "https://raw.githubusercontent.com/melmua/static-assets/main/website/pages/mlogs/authors/sarah-johnson.avif",
-      "lastUpdatedAt": "2026-06-12T10:30:00Z",
-      "blogContent": "https://raw.githubusercontent.com/melmua/static-assets/main/website/pages/mlogs/blogs/1/1_blog.md",
-      "readingTime": 7,
-      "category": {
-        "main": "product-reviews",
-        "sub": "Skincare Reviews"
-      },
-      "excerpt": "Discover the essential skincare products you need this summer to keep your skin healthy and glowing. From lightweight moisturizers to powerful sunscreens...",
-      "relatedPosts": ["2", "3"]
-    },
-    {
-      "id": "2",
-      "title": "Korean Beauty Secrets: 10-Step Skincare Routine",
-      "thumbnailUrl": "https://raw.githubusercontent.com/melmua/static-assets/main/website/pages/mlogs/blogs/2/images/2_thumbnail.avif",
-      "searchKeywords": [
-        "korean skincare",
-        "k-beauty",
-        "skincare routine",
-        "beauty tips"
-      ],
-      "author": "Melsta",
-      "authorProfilePic": "https://raw.githubusercontent.com/melmua/static-assets/main/website/pages/mlogs/authors/sarah-johnson.avif",
-      "lastUpdatedAt": "2026-05-14T10:00:00Z",
-      "blogContent": "https://raw.githubusercontent.com/melmua/static-assets/main/website/pages/mlogs/blogs/2/2_blog.md",
-      "readingTime": 7,
-      "category": {
-        "main": "beauty-tutorials",
-        "sub": "Skincare Routines"
-      },
-      "excerpt": "Unlock the secrets of Korean skincare with this detailed 10-step routine guide. Learn how to achieve that coveted glass skin effect.",
-      "relatedPosts": ["6", "11"]
-    },
-    {
-      "id": "3",
-      "title": "Best Luxury Foundations for Every Skin Type",
-      "thumbnailUrl": "https://raw.githubusercontent.com/melmua/static-assets/main/website/pages/mlogs/blogs/3/images/3_thumbnail.avif",
-      "searchKeywords": [
-        "foundation",
-        "luxury makeup",
-        "skin types",
-        "makeup review"
-      ],
-      "author": "Melsta",
-      "authorProfilePic": "https://raw.githubusercontent.com/melmua/static-assets/main/website/pages/mlogs/authors/sarah-johnson.avif",
-       "lastUpdatedAt": "2026-02-18T09:15:00Z",
-      "blogContent": "https://raw.githubusercontent.com/melmua/static-assets/main/website/pages/mlogs/blogs/3/3_blog.md",
-      "readingTime": 7,
-      "category": {
-        "main": "product-reviews",
-        "sub": "Makeup Reviews"
-      },
-      "excerpt": "Find your perfect match with our comprehensive guide to luxury foundations. Detailed reviews for every skin type and concern.",
-      "relatedPosts": ["1", "5"]
-    },
-    {
-      "id": "4",
-      "title": "Celebrity-Inspired Met Gala Looks 2025",
-      "thumbnailUrl": "https://raw.githubusercontent.com/melmua/static-assets/main/website/pages/mlogs/blogs/4/images/4_thumbnail.avif?v=2",
-      "searchKeywords": [
-        "met gala",
-        "celebrity makeup",
-        "red carpet",
-        "glamour"
-      ],
-      "author": "Melsta",
-      "authorProfilePic": "https://raw.githubusercontent.com/melmua/static-assets/main/website/pages/mlogs/authors/sarah-johnson.avif",
-      "lastUpdatedAt": "2026-05-08T14:20:00Z",
-      "blogContent": "https://raw.githubusercontent.com/melmua/static-assets/main/website/pages/mlogs/blogs/4/4_blog.md",
-      "readingTime": 7,
-      "category": {
-        "main": "beauty-trends",
-        "sub": "Celebrity Looks"
-      },
-      "excerpt": "Recreate the most stunning Met Gala 2025 makeup looks with our step-by-step celebrity-inspired tutorials.",
-      "relatedPosts": ["5", "7"]
-    },
-    {
-      "id": "5",
-      "title": "Advanced Contouring Techniques Masterclass",
-      "thumbnailUrl": "https://raw.githubusercontent.com/melmua/static-assets/main/website/pages/mlogs/blogs/5/images/5_thumbnail.avif?v=2",
-      "searchKeywords": [
-        "contouring",
-        "makeup techniques",
-        "professional makeup",
-        "face sculpting"
-      ],
-      "author": "Melsta",
-      "authorProfilePic": "https://raw.githubusercontent.com/melmua/static-assets/main/website/pages/mlogs/authors/sarah-johnson.avif",
-      "lastUpdatedAt": "2026-03-24T11:00:00Z",
-      "blogContent": "https://raw.githubusercontent.com/melmua/static-assets/main/website/pages/mlogs/blogs/5/5_blog.md",
-      "readingTime": 7,
-      "category": {
-        "main": "beauty-tutorials",
-        "sub": "Advanced Techniques"
-      },
-      "excerpt": "Master the art of contouring with professional techniques. Learn how to sculpt and define your features like a pro.",
-      "relatedPosts": ["3", "4"]
-    },
-    {
-      "id": "6",
-      "title": "Top 5 Vitamin C Serums Compared",
-      "thumbnailUrl": "https://raw.githubusercontent.com/melmua/static-assets/main/website/pages/mlogs/blogs/6/images/6_thumbnail.avif?v=2",
-      "searchKeywords": [
-        "vitamin c",
-        "serum",
-        "skincare",
-        "product comparison"
-      ],
-      "author": "Melsta",
-      "authorProfilePic": "https://raw.githubusercontent.com/melmua/static-assets/main/website/pages/mlogs/authors/sarah-johnson.avif",
-      "lastUpdatedAt": "2026-04-16T16:30:00Z",
-      "blogContent": "https://raw.githubusercontent.com/melmua/static-assets/main/website/pages/mlogs/blogs/6/6_blog.md",
-      "readingTime": 7,
-      "category": {
-        "main": "product-reviews",
-        "sub": "Skincare Reviews"
-      },
-      "excerpt": "An in-depth comparison of the top Vitamin C serums on the market. Find out which one is best for your skincare needs.",
-      "relatedPosts": ["2", "11"]
-    },
-    {
-      "id": "7",
-      "title": "Runway-Inspired Summer Makeup Trends",
-      "thumbnailUrl": "https://raw.githubusercontent.com/melmua/static-assets/main/website/pages/mlogs/blogs/7/images/7_thumbnail.avif?v=2",
-      "searchKeywords": [
-        "runway makeup",
-        "summer trends",
-        "fashion week",
-        "catwalk beauty"
-      ],
-      "author": "Melsta",
-      "authorProfilePic": "https://raw.githubusercontent.com/melmua/static-assets/main/website/pages/mlogs/authors/sarah-johnson.avif",
-      "lastUpdatedAt": "2026-07-03T13:45:00Z",
-      "blogContent": "https://raw.githubusercontent.com/melmua/static-assets/main/website/pages/mlogs/blogs/7/7_blog.md",
-      "readingTime": 7,
-      "category": {
-        "main": "beauty-trends",
-        "sub": "Runway Beauty"
-      },
-      "excerpt": "Get inspired by the latest runway makeup trends and learn how to adapt them for everyday wear.",
-      "relatedPosts": ["1", "4"]
-    },
-    {
-      "id": "8",
-      "title": "Ultimate Guide to Hair Styling Tools",
-      "thumbnailUrl": "https://raw.githubusercontent.com/melmua/static-assets/main/website/pages/mlogs/blogs/8/images/8_thumbnail.avif?v=2",
-      "searchKeywords": [
-        "hair tools",
-        "styling equipment",
-        "hair care",
-        "beauty tools"
-      ],
-      "author": "Melsta",
-      "authorProfilePic": "https://raw.githubusercontent.com/melmua/static-assets/main/website/pages/mlogs/authors/sarah-johnson.avif",
-      "lastUpdatedAt": "2026-07-03T13:45:00Z",
-      "blogContent": "https://raw.githubusercontent.com/melmua/static-assets/main/website/pages/mlogs/blogs/8/8_blog.md",
-      "readingTime": 7,
-      "category": {
-        "main": "product-reviews",
-        "sub": "Tools & Accessories"
-      },
-      "excerpt": "Everything you need to know about hair styling tools, from basic essentials to professional-grade equipment.",
-      "relatedPosts": ["9", "11"]
-    },
-    {
-      "id": "9",
-      "title": "5-Minute Everyday Makeup Tutorial",
-      "thumbnailUrl": "https://raw.githubusercontent.com/melmua/static-assets/main/website/pages/mlogs/blogs/9/images/9_thumbnail.avif?v=3",
-      "searchKeywords": [
-        "quick makeup",
-        "everyday looks",
-        "basic tutorial",
-        "makeup basics"
-      ],
-      "author": "Melsta",
-      "authorProfilePic": "https://raw.githubusercontent.com/melmua/static-assets/main/website/pages/mlogs/authors/sarah-johnson.avif",
-      "lastUpdatedAt": "2026-02-06T09:00:00Z",
-      "blogContent": "https://raw.githubusercontent.com/melmua/static-assets/main/website/pages/mlogs/blogs/9/9_blog.md",
+      "id": "13",
+      "title": "Winter Wedding Makeup Checklist: What Every Bride Should Consider Before Booking a Makeup Artist",
+      "thumbnailUrl": "http://localhost:8080/website/pages/mlogs/blogs/13/images/13_thumbnail.jpg",
+      "searchKeywords": [],
+      "author": "Melsta Studio Editorial Desk",
+      "authorProfilePic": "https://raw.githubusercontent.com/melmua/static-assets/main/website/pages/mlogs/authors/default.jpg",
+      "lastUpdatedAt": "2026-12-11T12:00:00Z",
+      "blogContent": "http://localhost:8080/website/pages/mlogs/blogs/13/13_blog.md",
       "readingTime": 7,
       "category": {
         "main": "beauty-tutorials",
         "sub": "Makeup Basics"
       },
-      "excerpt": "Perfect your everyday makeup routine with this quick and easy 5-minute tutorial suitable for beginners.",
-      "relatedPosts": ["3", "5"]
+      "excerpt": "",
+      "layout": "editorial",
+      "slug": "winter-wedding-makeup-checklist"
     },
-
-    {
-      "id": "11",
-      "title": "Sustainable Beauty Products Guide",
-      "thumbnailUrl": "https://raw.githubusercontent.com/melmua/static-assets/main/website/pages/mlogs/blogs/11/images/11_thumbnail.avif?v=refresh2024",
-      "searchKeywords": [
-        "sustainable beauty",
-        "eco-friendly",
-        "green beauty",
-        "product review"
-      ],
-      "author": "Melsta",
-      "authorProfilePic": "https://raw.githubusercontent.com/melmua/static-assets/main/website/pages/mlogs/authors/sarah-johnson.avif",
-      "lastUpdatedAt": "2026-06-26T11:15:00Z",
-      "blogContent": "https://raw.githubusercontent.com/melmua/static-assets/main/website/pages/mlogs/blogs/11/11_blog.md",
-      "readingTime": 7,
-      "category": {
-        "main": "product-reviews",
-        "sub": "Makeup Reviews"
-      },
-      "excerpt": "Your comprehensive guide to sustainable and eco-friendly beauty products that don't compromise on quality.",
-      "relatedPosts": ["6", "8"]
-    },
-
     {
       "id": "12",
       "title": "’Tis the Season of Parties! Guide to Sweatproof Makeup for Sangeet, Reception or New Year’s Eve",
@@ -229,7 +30,7 @@
         "how to make makeup last longer"
       ],
       "author": "Melsta Studio Editorial Desk",
-      "authorProfilePic": "https://raw.githubusercontent.com/melmua/static-assets/main/website/pages/mlogs/authors/sarah-johnson.avif",
+      "authorProfilePic": "https://raw.githubusercontent.com/melmua/static-assets/main/website/pages/mlogs/authors/default.jpg",
       "lastUpdatedAt": "2026-12-04T12:00:00Z",
       "blogContent": "https://raw.githubusercontent.com/melmua/static-assets/main/website/pages/mlogs/blogs/12/12_blog.md",
       "readingTime": 5,
@@ -240,6 +41,226 @@
       "excerpt": "Dancing for hours? Nine professional makeup artists share how to make party makeup last through a sangeet, reception or New Year's Eve, from skin prep to touch-ups.",
       "layout": "editorial",
       "slug": "guide-to-sweatproof-makeup-for-sangeet-reception-or-new-years-party"
-  }
+    },
+    {
+      "id": "11",
+      "title": "Sustainable Beauty Products Guide",
+      "thumbnailUrl": "https://raw.githubusercontent.com/melmua/static-assets/main/website/pages/mlogs/blogs/11/images/11_thumbnail.avif?v=refresh2024",
+      "searchKeywords": [
+        "sustainable beauty",
+        "eco-friendly",
+        "green beauty",
+        "product review"
+      ],
+      "author": "Melsta",
+      "authorProfilePic": "https://raw.githubusercontent.com/melmua/static-assets/main/website/pages/mlogs/authors/default.jpg",
+      "lastUpdatedAt": "2026-06-26T11:15:00Z",
+      "blogContent": "https://raw.githubusercontent.com/melmua/static-assets/main/website/pages/mlogs/blogs/11/11_blog.md",
+      "readingTime": 7,
+      "category": {
+        "main": "product-reviews",
+        "sub": "Makeup Reviews"
+      },
+      "excerpt": "Your comprehensive guide to sustainable and eco-friendly beauty products that don't compromise on quality.",
+      "relatedPosts": ["6", "8"]
+    },
+    {
+      "id": "9",
+      "title": "5-Minute Everyday Makeup Tutorial",
+      "thumbnailUrl": "https://raw.githubusercontent.com/melmua/static-assets/main/website/pages/mlogs/blogs/9/images/9_thumbnail.avif?v=3",
+      "searchKeywords": [
+        "quick makeup",
+        "everyday looks",
+        "basic tutorial",
+        "makeup basics"
+      ],
+      "author": "Melsta",
+      "authorProfilePic": "https://raw.githubusercontent.com/melmua/static-assets/main/website/pages/mlogs/authors/default.jpg",
+      "lastUpdatedAt": "2026-02-06T09:00:00Z",
+      "blogContent": "https://raw.githubusercontent.com/melmua/static-assets/main/website/pages/mlogs/blogs/9/9_blog.md",
+      "readingTime": 7,
+      "category": {
+        "main": "beauty-tutorials",
+        "sub": "Makeup Basics"
+      },
+      "excerpt": "Perfect your everyday makeup routine with this quick and easy 5-minute tutorial suitable for beginners.",
+      "relatedPosts": ["3", "5"]
+    },
+    {
+      "id": "8",
+      "title": "Ultimate Guide to Hair Styling Tools",
+      "thumbnailUrl": "https://raw.githubusercontent.com/melmua/static-assets/main/website/pages/mlogs/blogs/8/images/8_thumbnail.avif?v=2",
+      "searchKeywords": [
+        "hair tools",
+        "styling equipment",
+        "hair care",
+        "beauty tools"
+      ],
+      "author"  : "Melsta",
+      "authorProfilePic": "https://raw.githubusercontent.com/melmua/static-assets/main/website/pages/mlogs/authors/default.jpg",
+      "lastUpdatedAt": "2026-07-03T13:45:00Z",
+      "blogContent": "https://raw.githubusercontent.com/melmua/static-assets/main/website/pages/mlogs/blogs/8/8_blog.md",
+      "readingTime": 7,
+      "category": {
+        "main": "product-reviews",
+        "sub": "Tools & Accessories"
+      },
+      "excerpt": "Everything you need to know about hair styling tools, from basic essentials to professional-grade equipment.",
+      "relatedPosts": ["9", "11"]
+    },
+    {
+      "id": "7",
+      "title": "Runway-Inspired Summer Makeup Trends",
+      "thumbnailUrl": "https://raw.githubusercontent.com/melmua/static-assets/main/website/pages/mlogs/blogs/7/images/7_thumbnail.avif?v=2",
+      "searchKeywords": [
+        "runway makeup",
+        "summer trends",
+        "fashion week",
+        "catwalk beauty"
+      ],
+      "author": "Melsta",
+      "authorProfilePic": "https://raw.githubusercontent.com/melmua/static-assets/main/website/pages/mlogs/authors/default.jpg",
+      "lastUpdatedAt": "2026-07-03T13:45:00Z",
+      "blogContent": "https://raw.githubusercontent.com/melmua/static-assets/main/website/pages/mlogs/blogs/7/7_blog.md",
+      "readingTime": 7,
+      "category": {
+        "main": "beauty-trends",
+        "sub": "Runway Beauty"
+      },
+      "excerpt": "Get inspired by the latest runway makeup trends and learn how to adapt them for everyday wear.",
+      "relatedPosts": ["1", "4"]
+    },
+    {
+      "id": "6",
+      "title": "Top 5 Vitamin C Serums Compared",
+      "thumbnailUrl": "https://raw.githubusercontent.com/melmua/static-assets/main/website/pages/mlogs/blogs/6/images/6_thumbnail.avif?v=2",
+      "searchKeywords": [
+        "vitamin c",
+        "serum",
+        "skincare",
+        "product comparison"
+      ],
+      "author": "Melsta",
+      "authorProfilePic": "https://raw.githubusercontent.com/melmua/static-assets/main/website/pages/mlogs/authors/default.jpg",
+      "lastUpdatedAt": "2026-04-16T16:30:00Z",
+      "blogContent": "https://raw.githubusercontent.com/melmua/static-assets/main/website/pages/mlogs/blogs/6/6_blog.md",
+      "readingTime": 7,
+      "category": {
+        "main": "product-reviews",
+        "sub": "Skincare Reviews"
+      },
+      "excerpt": "An in-depth comparison of the top Vitamin C serums on the market. Find out which one is best for your skincare needs.",
+      "relatedPosts": ["2", "11"]
+    },
+    {
+      "id": "5",
+      "title": "Advanced Contouring Techniques Masterclass",
+      "thumbnailUrl": "https://raw.githubusercontent.com/melmua/static-assets/main/website/pages/mlogs/blogs/5/images/5_thumbnail.avif?v=2",
+      "searchKeywords": [
+        "contouring",
+        "makeup techniques",
+        "professional makeup",
+        "face sculpting"
+      ],
+      "author": "Melsta",
+      "authorProfilePic": "https://raw.githubusercontent.com/melmua/static-assets/main/website/pages/mlogs/authors/default.jpg",
+      "lastUpdatedAt": "2026-03-24T11:00:00Z",
+      "blogContent": "https://raw.githubusercontent.com/melmua/static-assets/main/website/pages/mlogs/blogs/5/5_blog.md",
+      "readingTime": 7,
+      "category": {
+        "main": "beauty-tutorials",
+        "sub": "Advanced Techniques"
+      },
+      "excerpt": "Master the art of contouring with professional techniques. Learn how to sculpt and define your features like a pro.",
+      "relatedPosts": ["3", "4"]
+    },
+    {
+      "id": "4",
+      "title": "Celebrity-Inspired Met Gala Looks 2025",
+      "thumbnailUrl": "https://raw.githubusercontent.com/melmua/static-assets/main/website/pages/mlogs/blogs/4/images/4_thumbnail.avif?v=2",
+      "searchKeywords": [
+        "met gala",
+        "celebrity makeup",
+        "red carpet",
+        "glamour"
+      ],
+      "author": "Melsta",
+      "authorProfilePic": "https://raw.githubusercontent.com/melmua/static-assets/main/website/pages/mlogs/authors/default.jpg",
+      "lastUpdatedAt": "2026-05-08T14:20:00Z",
+      "blogContent": "https://raw.githubusercontent.com/melmua/static-assets/main/website/pages/mlogs/blogs/4/4_blog.md",
+      "readingTime": 7,
+      "category": {
+        "main": "beauty-trends",
+        "sub": "Celebrity Looks"
+      },
+      "excerpt": "Recreate the most stunning Met Gala 2025 makeup looks with our step-by-step celebrity-inspired tutorials.",
+      "relatedPosts": ["5", "7"]
+    },
+    {
+      "id": "3",
+      "title": "Best Luxury Foundations for Every Skin Type",
+      "thumbnailUrl": "https://raw.githubusercontent.com/melmua/static-assets/main/website/pages/mlogs/blogs/3/images/3_thumbnail.avif",
+      "searchKeywords": [
+        "foundation",
+        "luxury makeup",
+        "skin types",
+        "makeup review"
+      ],
+      "author": "Melsta",
+      "authorProfilePic": "https://raw.githubusercontent.com/melmua/static-assets/main/website/pages/mlogs/authors/default.jpg",
+      "lastUpdatedAt": "2026-02-18T09:15:00Z",
+      "blogContent": "https://raw.githubusercontent.com/melmua/static-assets/main/website/pages/mlogs/blogs/3/3_blog.md",
+      "readingTime": 7,
+      "category": {
+        "main": "product-reviews",
+        "sub": "Makeup Reviews"
+      },
+      "excerpt": "Find your perfect match with our comprehensive guide to luxury foundations. Detailed reviews for every skin type and concern.",
+      "relatedPosts": ["1", "5"]
+    },
+    {
+      "id": "2",
+      "title": "Korean Beauty Secrets: 10-Step Skincare Routine",
+      "thumbnailUrl": "https://raw.githubusercontent.com/melmua/static-assets/main/website/pages/mlogs/blogs/2/images/2_thumbnail.avif",
+      "searchKeywords": [
+        "korean skincare",
+        "k-beauty",
+        "skincare routine",
+        "beauty tips"
+      ],
+      "author": "Melsta",
+      "authorProfilePic": "https://raw.githubusercontent.com/melmua/static-assets/main/website/pages/mlogs/authors/default.jpg",
+      "lastUpdatedAt": "2026-05-14T10:00:00Z",
+      "blogContent": "https://raw.githubusercontent.com/melmua/static-assets/main/website/pages/mlogs/blogs/2/2_blog.md",
+      "readingTime": 7,
+      "category": {
+        "main": "beauty-tutorials",
+        "sub": "Skincare Routines"
+      },
+      "excerpt": "Unlock the secrets of Korean skincare with this detailed 10-step routine guide. Learn how to achieve that coveted glass skin effect.",
+      "relatedPosts": ["6", "11"]
+    },
+    {
+      "id": "1",
+      "title": "10 Must-Have Summer Skincare Products",
+      "thumbnailUrl": "https://raw.githubusercontent.com/melmua/static-assets/main/website/pages/mlogs/blogs/1/images/1_thumbnail.avif",
+      "searchKeywords": [
+        "skincare",
+        "summer beauty",
+        "sunscreen",
+        "hydration"
+      ],
+      "author": "Melsta",
+      "authorProfilePic": "https://raw.githubusercontent.com/melmua/static-assets/main/website/pages/mlogs/authors/default.jpg",
+      "lastUpdatedAt": "2026-06-12T10:30:00Z",
+      "blogContent": "https://raw.githubusercontent.com/melmua/static-assets/main/website/pages/mlogs/blogs/1/1_blog.md",
+      "readingTime": 7,
+      "category": {
+        "main": "product-reviews",
+        "sub": "Skincare Reviews"
+      },
+      "excerpt": "Discover the essential skincare products you need this summer to keep your skin healthy and glowing. From lightweight moisturizers to powerful sunscreens...",
+      "relatedPosts": ["2", "3"]
+    }
   ]
 }
