@@ -10,7 +10,7 @@ website/pages/mlogs/
 ├── blogs/             # Blog content directory
 │   ├── 1/            # Blog post directories (numbered)
 │   │   ├── images/   # Blog-specific images
-│   │   │   └── 1_thumbnail.avif
+│   │   │   └── 1_thumbnail.jpg
 │   │   └── 1_blog.md # Blog content file
 │   └── ...
 └── authors/          # Author profile pictures
@@ -70,10 +70,10 @@ Your content here in any valid Markdown format...
 ### 4. Add Images
 
 1. Add thumbnail image:
-   - Name format: `<blog-id>_thumbnail.png`
+   - Name format: `<blog-id>_thumbnail.jpg`
    - Location: `blogs/<blog-id>/images/`
-   - Example: `blogs/13/images/13_thumbnail.avif`
-   - URL format in JSON: `https://raw.githubusercontent.com/melmua/static-assets/main/website/pages/mlogs/blogs/<blog-id>/images/<blog-id>_thumbnail.png`
+   - Example: `blogs/13/images/13_thumbnail.jpg`
+   - URL format in JSON: `https://raw.githubusercontent.com/melsta-studio/static-assets/main/website/pages/mlogs/blogs/<blog-id>/images/<blog-id>_thumbnail.jpg`
 
 2. Blog content images:
    - Store all blog-related images in the `blogs/<blog-id>/images/` directory
@@ -96,7 +96,7 @@ Add a new entry to the `blogItems` array in `mlogs.json`:
 {
   "id": "<blog-id>",
   "title": "Your Blog Title",
-  "thumbnailUrl": "https://raw.githubusercontent.com/melmua/static-assets/main/website/pages/mlogs/blogs/<blog-id>/images/<blog-id>_thumbnail.png",
+  "thumbnailUrl": "https://raw.githubusercontent.com/melsta-studio/static-assets/main/website/pages/mlogs/blogs/<blog-id>/images/<blog-id>_thumbnail.jpg",
   "searchKeywords": [
     "keyword1",
     "keyword2",
