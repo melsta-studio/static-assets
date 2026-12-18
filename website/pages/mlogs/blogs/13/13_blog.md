@@ -1,290 +1,156 @@
-Let’s be honest. Wedding planning comes with approximately 847 decisions, and somehow, choosing your makeup artist becomes one of the most stressful ones.
+# Before you book
 
-You’ve saved Pinterest references, stalked Instagram profiles, sent screenshots to your friends, changed your mind about your eye makeup at least three times, and are probably still wondering whether you want a soft glam look or something a little more dramatic.
+### The Wedding Makeup Checklist You Need: 7 Things Every Bride Should Consider Before Booking a Makeup Artist
 
-And that’s completely normal.
+*Because your wedding makeup deserves more than a last-minute Instagram search.*
 
-**But here’s something worth remembering:** your bridal makeup is not just about looking good when you leave the makeup chair. It needs to look beautiful through the pheras, the photographs, the hugs, the happy tears, the endless greetings and, of course, those pictures you’ll be looking at for years.
+*Part 1 of a 2 Part Series*
 
-Winter weddings make things a little more interesting, too. Cooler weather, dry skin, long outdoor ceremonies and warm indoor venues can all affect how your makeup looks and wears.
-So before you pay that booking advance, here’s a winter bridal makeup checklist worth keeping handy. We’ve covered everything from choosing the right makeup aesthetic to the tiny details that are very easy to overlook.
+(Cover image: Pinterest, glam_by_neet, Royal red bride with pop of golden shimmer and smudged liner look.)
 
+Let's be honest. Wedding planning comes with 847 (and counting!) decisions, and choosing your makeup artist somehow becomes one of the biggest ones.
 
-## 1. Start with the makeup aesthetic, not the makeup artist
+You've saved Pinterest references, stalked Instagram profiles, sent screenshots to your friends, and probably changed your mind about your bridal look at least three times.
 
-Before you start shortlisting artists, figure out what kind of bride you want to be.
-Not what is trending on Instagram. Not what your favourite celebrity wore at her wedding. What actually feels like you?
+<u>Then comes the real struggle:</u> finding an artist whose work you love, whose prices fit your budget and who's actually available on your wedding date.
 
-Bridal makeup has moved well beyond the idea that every bride needs a full-coverage base, sharply carved contour, dramatic cut crease and a very obvious nude lip.
-Some of the most interesting bridal beauty directions right now are all about looking polished without looking overly done.
+This is exactly where the search can get overwhelming. But before you pay that booking advance, <u>here are seven things worth checking.</u>
 
-Here are a few looks worth exploring:
+## Know the look you're actually going for
 
-**Skin-like glam:** Think lightweight, buildable foundation, natural skin texture, softly defined eyes and just enough coverage to even things out. The idea is to look like yourself, only a little more polished.
+Before shortlisting makeup artists, figure out your bridal aesthetic.
 
-**Cloud skin:** Somewhere between dewy and matte, this finish gives your skin a soft, velvety appearance without making it look flat. It’s a lovely option if you want radiance without excessive shine.
+Are you a skin-like glam girlie? Someone who loves soft, velvety cloud skin? Or are you leaning towards smoked-out eyes, blurred lips, and a little metallic drama?
 
-**Monochromatic makeup:** One colour family across your eyes, cheeks and lips. Rosewood, mauve, terracotta, peach and cinnamon tones can create a beautifully coordinated look without making everything feel too matchy-matchy.
+Some looks worth exploring that are trending big this season:
 
-**Softly smoked eyes:** Forget the extremely sharp eyeliner if that’s not your thing. Smudged kohl, softly blended brown shadow and diffused lash lines create definition without looking too harsh.
+- **Skin-like glam:** Lightweight, natural-looking base with a polished finish.
+- **Cloud skin**: Soft, velvety skin that's neither completely matte nor overly dewy.
+- **Monochromatic makeup**: Coordinated shades across your eyes, cheeks, and lips.
+- **Soft smoked eyes:** Diffused browns, smudged kohl and softly defined lashes.
+- **Frosted details**: A little champagne shimmer or metallic sparkle for that winter wedding glow.
 
-**Blurred lips:** Instead of a perfectly outlined, heavy matte lip, think softly diffused edges with a satin or creamy finish. Rose, berry, wine and muted brown shades are worth experimenting with.
+<img src="https://raw.githubusercontent.com/melsta-studio/static-assets/refs/heads/main/website/pages/mlogs/blogs/13/images/mlog13_img3.png" alt="Collage of five bridal makeup looks">
 
-**Frosted and metallic details:** A little champagne shimmer, pearlised highlight or a subtle metallic wash on the eyes can add something special to a winter evening look.
+(Source: left to right: Ananya Pandey, Kendall Jenner, Dhivya Shree Pinterest: dhivyasrii, Deepika Padukone, Pinterest)
 
-These are inspirations, not rules. Your artist should be able to adapt them to your features, outfit, skin tone and personal style.
+Save your references, but remember: <mark>what looks beautiful on someone else might need a little tweaking to work for you.</mark>
 
-## 2. Your winter skin prep matters more than you think
-Here’s a small detail that can make a huge difference: winter skin can behave very differently from what you’re used to.
+> <span class="pink">A little Melsta tip</span>: Once you know the kind of look you want, browse makeup artists whose work matches your aesthetic. Instead of randomly scrolling through hundreds of Instagram profiles, Melsta Studio lets you explore artist profiles and their work to help you narrow down your options.
 
-Cold air, low humidity and indoor heating can leave your skin feeling tight or dehydrated. And when the skin underneath is dry, foundation can cling to flaky patches, settle around the nose or look uneven.
+[Browse makeup artists →](https://melsta.studio)
 
-This is why your makeup artist should know your skin type and current skin condition before deciding on the base.
-A few things to discuss during your consultation:
+## Don't fall for the Instagram grid alone
 
-- Do you have dry patches around your nose, mouth or forehead?
-- Does your skin get oily despite feeling dehydrated?
-- Do you have active acne, pigmentation or textured areas?
-- Are you using retinol, exfoliating acids or prescription skincare?
-- Have you experienced reactions to any makeup or skincare ingredients?
+A beautiful Instagram feed doesn't necessarily tell you everything about an artist's work.
 
-Also, don’t suddenly introduce a new facial, peel, active serum or intensive treatment right before the wedding. A last-minute experiment is not worth an unexpected breakout or irritation.
+Ask for unedited or minimally edited photographs, videos in natural daylight, and pictures taken under flash. Look at brides with different skin tones, features, and makeup preferences.
 
-Stick to a skincare routine that already works for you, and give your artist an honest picture of your skin.
+<img src="https://raw.githubusercontent.com/melsta-studio/static-assets/refs/heads/main/website/pages/mlogs/blogs/13/images/mlog13_img4.png" alt="Bridal portrait with a note that makeup portfolio photos should be unedited and taken in natural light">
 
- ![IMAGE 1]( http://localhost:8080/website/pages/mlogs/blogs/13/images/mlog13_img1.jpg)
+And here's something to notice: <mark>does every bride look the same?</mark> You want an artist who understands your face and personal style, not someone who gives everyone the exact same look.
 
-## 3. Don’t book based on Instagram pictures alone
+> <span class="pink">That's why we at Melsta Studio select our artists through a triple-vetting procedure to ensure they actually deliver. And it doesn't just stop there. You can also schedule video consultations with your three shortlisted artists, even before booking a trial. Speak to them, understand their approach, see if you vibe with them, and then decide who you'd like to book.</span>
+>
+> <span class="pink">Because finding the right makeup artist is as much about trusting the person as it is about loving their work.</span>
 
-An artist’s Instagram grid is a good starting point. It is not the entire portfolio.
-Look beyond the perfectly edited close-ups and promotional photographs.
+## Schedule that makeup trial. No excuses.
 
-Ask to see:
-- Full bridal looks, including the eyes, lips, base and hair.
-- Unedited or minimally edited photographs.
-- Videos of brides in natural daylight.
-- Makeup photographed under flash.
-- Different skin tones and skin types.
-- Brides with different makeup preferences, from minimal to full glam.
+A makeup trial is where your Pinterest board meets reality.
 
-One thing to notice: does every bride look exactly the same?
+Carry your outfit pictures, jewellery references, and a few makeup inspirations. Then pay attention to the details:
 
-If every portfolio picture has the same eye shape, the same contour, the same eyebrow style and the same lip colour, ask how much the artist customises each look.
+- Does your foundation match your face, neck and chest?
+- Does the concealer crease or look too bright?
+- Are the lashes comfortable?
+- Does the lip colour complement your outfit?
+- Does the makeup look good in natural light and flash?
 
-You want someone who can recreate a reference while making it work for your face, rather than simply applying their signature look to everyone.
+> <span class="pink">A little Melsta tip</span>: <mark>Wear the trial makeup for a few hours if possible.</mark> You'll get a better idea of how it settles and feels.
 
-## 4. Schedule a makeup trial. Seriously, don’t skip it.
+Before you finalise your artist, make sure you have a clear idea of the pricing and services involved. Comparing options beforehand can save you quite a bit of back-and-forth.
 
-A makeup trial is not an unnecessary expense. It is an opportunity to find out whether the look you have imagined actually works for you.
+## HD, airbrush or traditional makeup? Know the difference.
 
-Bring your outfit pictures, jewellery references and makeup inspiration. If you already know which hairstyle you want, bring those references, too.
+<img src="https://raw.githubusercontent.com/melsta-studio/static-assets/refs/heads/main/website/pages/mlogs/blogs/13/images/mlog13_img5.png" alt="Makeup products, an airbrush and a makeup brush kit">
 
-During the trial, pay attention to these little things:
+You'll probably hear all three terms while shortlisting artists.
 
-**The foundation match:** Check your face, neck and chest together. Your foundation should blend seamlessly with the rest of your skin. A face that looks noticeably lighter than your neck is not the goal.
+HD makeup uses finely milled products to create a smooth-looking finish. Airbrush makeup uses a machine to apply a fine mist of product. Traditional makeup relies on brushes and sponges to build the desired finish.
 
-**The under-eye situation:** Does the concealer crease immediately? Does it look too bright or grey in photographs? Is there too much product underneath your eyes?
+None of these is automatically better than the others. Your skin, preferred coverage, and the artist's technique matter much more.
 
-**The blush placement:** Does the blush complement your face shape? Does it disappear after an hour? Is it too close to your nose or too low on your cheeks?
+Ask your artist what they'd recommend for you and why. And don't just pick the most expensive option because it sounds fancy. <mark>Understand what you're paying for!</mark>
 
-**The lip colour:** Does it complement your outfit and overall look? Does it feel comfortable? Does the formula become dry after a while?
+## Your makeup should get along with your outfit
 
-**The lashes:** Are they comfortable? Can you blink normally? Do they feel too heavy or look too dramatic for your preference?
+<img src="https://raw.githubusercontent.com/melsta-studio/static-assets/refs/heads/main/website/pages/mlogs/blogs/13/images/mlog13_img6.png" alt="Bride wearing a green maang tikka, necklace and earrings">
 
-**The overall finish:** Does your makeup look good in natural light, indoor lighting and flash photography?
+(Model: Ridha, Photography credit: Valluva Akash)
 
-And one more thing: wear your trial makeup for a few hours if possible. Notice how it settles, whether it separates and how comfortable it feels.
+Your makeup, jewellery, hairstyle and outfit should <mark>feel like one complete look.</mark> A pastel reception outfit might call for something very different from a heavily embroidered red lehenga.
 
-A look that photographs beautifully for the first fifteen minutes should ideally continue to look good after several hours, too.
+Share your outfit pictures, jewellery, neckline and dupatta references with your artist beforehand. Don't forget to discuss little details like brow definition, lashes, body makeup and how your hairstyle will work with your dupatta.
 
-![IMAGE 2]( http://localhost:8080/website/pages/mlogs/blogs/13/images/mlog13_img2.jpg)
+A good artist will understand the entire look you're trying to create, not just the makeup reference you've sent them.
 
-## 5. Understand the difference between HD, airbrush and regular makeup
-You will probably come across these terms while shortlisting makeup artists. But don’t let the terminology make the decision for you.
+## Know who's actually showing up to do your makeup on your wedding day
 
-**HD makeup** generally uses finely milled products designed to create a smooth-looking finish, particularly under high-resolution photography. It can work beautifully when applied in the right amount.
+<img src="https://raw.githubusercontent.com/melsta-studio/static-assets/refs/heads/main/website/pages/mlogs/blogs/13/images/mlog13_img7.png" alt="Makeup artist applying eyeliner to a client">
 
-**Airbrush makeup** uses an airbrush machine to apply a fine mist of product. It can create a lightweight, even finish, but the result depends on the products, technique and skin preparation.
+This is a question worth confirming before you get attached to someone's portfolio.
 
-**Traditional makeup** uses brushes, sponges and other conventional application techniques. A skilled artist can create anything from a sheer, skin-like finish to full bridal glam.
+- Will the artist you've personally shortlisted do your makeup?
+- Will someone from their team handle it?
+- Will they be managing multiple clients on the same day?
+- Clarify whether hair styling, draping, lashes, body makeup, and touch-ups are included in your package.
 
-There isn’t one universally superior technique. Your skin, desired coverage, comfort and the artist’s expertise matter much more than the label.
+A team is absolutely fine. <mark>Just make sure you know exactly what you're booking.</mark>
 
-Ask your artist which technique they recommend for you and why.
+And while you're at it, compare the artist's pricing and experience with other options before making the final call. That's the whole point of doing your research!
 
-## 6. Your makeup needs to work with your outfit, jewellery and lighting
-This is where the little details really come together.
+## Get the money and booking details sorted
 
-A makeup look that works beautifully with a pastel reception gown might not be the best match for a heavily embroidered red lehenga.
+Before transferring that advance, get a clear breakdown of the final cost. Check for additional charges involving travel, accommodation, early morning bookings, extra looks, touch-ups, and additional services.
 
-Similarly, your jewellery can influence how much definition or shimmer you want around your eyes.
+Also, discuss cancellation policies, rescheduling, backup arrangements and what happens if the artist is unavailable.
 
-Before finalising your look, share:
+<mark>Get everything confirmed in writing.</mark> Future you will thank you.
 
-- Pictures of your complete outfit.
-- Jewellery, including your maang tikka, nath and earrings.
-- Dupatta or veil placement.
-- Blouse neckline and sleeve details.
-- Wedding venue photographs, if available.
-- Whether the ceremony is during the day or evening.
+## A little bridal booking checklist
 
-Think about lighting, too.
+- [ ] Finalised your makeup aesthetic.
+- [ ] Checked the artist's actual bridal work.
+- [ ] Scheduled a makeup trial.
+- [ ] Discussed the right makeup technique.
+- [ ] Shared outfit and jewellery references.
+- [ ] Confirmed services and who will do your makeup.
+- [ ] Received the complete pricing and booking terms.
 
-A daytime outdoor ceremony, a warm-lit banquet hall and a night-time reception all photograph differently. Your artist should consider these conditions when choosing the base, blush, highlight and eye makeup.
+## So, where does Melsta Studio come in?
 
-For instance, a very reflective base might look gorgeous in person but appear excessively shiny in certain photographs. On the other hand, too much powder can make skin look flat.
+Here's the thing: finding a makeup artist shouldn't feel like a separate wedding-planning project in itself.
 
-The sweet spot is a finish that looks good both in person and on camera.
+Between Instagram DMs, recommendations from friends, endless screenshots and trying to figure out who's available and what they charge, the process can get exhausting.
 
-## 7. Don’t underestimate the little details: brows, lashes, lips and body makeup
+That's what Melsta Studio is here to simplify.
 
-Sometimes, it isn’t the big makeup decisions that make or break the final look. It’s the tiny details.
+<div class="pink-panel">
 
-Here’s what you should discuss with your artist:
+We bring vetted, certified, and trained makeup professionals together on one platform, where you can explore their profiles, their work, compare prices, ratings, and experience, and find the perfect artist for your occasion in just a few steps.
 
-**Brows:** Do you prefer naturally fluffy brows, softly filled brows or a more defined shape? Your brows frame your face, so the shape and intensity matter.
+Whether you're looking for a soft-glam artist for your engagement, a bridal makeup professional for the big day or someone for all those wedding functions in between, you can explore your options without starting your search from scratch every single time.
 
-**Lashes:** Ask whether individual lashes, clusters or a strip lash would work better for your eye shape. Also, make sure the adhesive is suitable for you if you have sensitive eyes.
+Less scrolling. More finding your kind of glam.
 
-**Lips:** Discuss lip lining, layering and the finish you prefer. A lip liner in a similar shade can help maintain definition as lipstick wears off.
+Your bridal look is waiting.
 
-**Body makeup:** If your outfit exposes your shoulders, arms, back or collarbones, ask whether body makeup or subtle body highlighting is included. Don’t assume it is.
+[Find your makeup artist on Melsta Studio →](https://melsta.studio)
 
-**Hairline and parting:** If you’re wearing a bun, braid or middle parting, discuss how the hairline will be finished and whether any visible gaps need attention.
+</div>
 
-**Dupatta setting:** Your hairstyle may look perfect before the dupatta is pinned, but the final arrangement can change everything. Make sure your artist and draping professional coordinate.
+# Before your wedding day
 
-These details are worth discussing before the wedding morning, not while everyone is waiting for you to get ready.
+### Winter Bridal Makeup: 7 Things to Get Right Before Your Wedding Day
 
-## 8. Winter weddings need a slightly different makeup strategy
-
-Winter makeup isn’t simply summer makeup with a heavier moisturiser.
-
-The weather can affect your skin, your lips and how different products sit throughout the day.
-
-A few things your makeup artist should consider:
-
-- Hydrating skin prep to avoid a tight or flaky base.
-- Thin, buildable foundation layers instead of unnecessary product buildup.
-- Cream blush and bronzer for a more dimensional finish.
-- Targeted powder application instead of heavily setting the entire face.
-- A comfortable lip formula that doesn’t emphasise dryness.
-- Waterproof eye products, especially if you expect happy tears.
-- Setting products that suit your skin and the conditions of the venue.
-
-Also, remember that winter weddings aren’t necessarily sweat-free. A crowded sangeet, dancing, warm indoor lighting and long ceremonies can still make you warm.
-
-Your makeup needs to be comfortable and flexible, not just designed for cold weather.
-
-## 9. Ask these questions before paying the booking advance
-
-This is the practical part. You may love an artist’s work, but you still need to understand exactly what you’re paying for.
-
-Before confirming your booking, ask:
-
-1. Will you personally be doing my makeup on the wedding day?
-2. Is hair styling included in the package?
-3. Is draping included?
-4. Are lashes and extensions included?
-5. Is body makeup included or charged separately?
-6. How many people can you accommodate on the same day?
-7. Will you bring assistants?
-8. How much time will you need for each look?
-9. Are touch-ups included?
-10. Are travel, accommodation or early morning charges extra?
-11. What happens if the ceremony gets delayed?
-12. What is your policy for cancellations, rescheduling or emergencies?
-13. Are additional looks or outfit changes charged separately?
-
-And please, get the final package details in writing.
-
-A verbal confirmation is not enough when you’re coordinating a wedding with multiple vendors, tight schedules and several people involved.
-
-## 10. Plan your wedding morning timeline in advance
-
-One of the most overlooked parts of booking a makeup artist is figuring out how much time they actually need.
-You don’t want to be rushing through your eye makeup because the photographer has arrived, the baraat is waiting or your ceremony is about to begin.
-Ask your artist to share a realistic getting-ready timeline.
-Account for:
-- Skin preparation.
-- Hair styling.
-- Makeup application.
-- Outfit changes.
-- Jewellery and accessories.
-- Dupatta setting and final checks.
-- Photography before leaving the room.
-- A little buffer for unexpected delays.
-
-If your mother, sister or bridesmaids are also getting ready with the same artist or team, make sure their timings are planned separately.
-
-Your wedding morning should not feel like a race against the clock.
-
-## 11. Put together a tiny bridal touch-up kit
-
-Your makeup artist may do the finishing touches, but you should still have a few essentials with you.
-
-Ask someone you trust to keep a small pouch handy with:
-
-- Your lipstick or lip tint.
-- Lip balm.
-- Blotting papers.
-- A compact or a small amount of setting powder.
-- A clean powder puff.
-- A few tissues.
-- A small mirror.
-- Any personal skincare or medication you may need.
-
-For winter weddings, lip balm is particularly useful. Cold weather, long conversations and hours of photographs can leave your lips feeling dry.
-
-Avoid piling on more powder every time you notice shine. Blot first, then touch up only where necessary.
-
-## 12. Finally, choose an artist who listens to you
-
-This might be the most important point on the entire checklist.
-
-Your makeup artist will be spending a significant part of your wedding day with you. You should feel comfortable communicating with them, asking questions and sharing what you do or don’t like.
-
-Pay attention to how they respond during your consultation.
-
-Do they ask about your preferences? Do they understand your references? Are they willing to explain why a certain look may or may not work? Do they respect your budget and communicate clearly?
-
-You don’t need an artist who agrees with everything you say. You need one who understands what you’re trying to achieve and knows how to get there.
-
-And remember, you don’t have to look like a completely different person on your wedding day.
-
-You can wear a red lip, a dramatic eye, a soft blush, a glowing base or barely-there makeup. There is no single definition of a beautiful bride.
-
-The best bridal makeup is the one that makes you feel comfortable, confident and completely yourself.
-
-Your winter bridal makeup checklist
-Before you confirm your makeup artist, make sure you’ve ticked these off:
-- [X] Finalised your preferred makeup aesthetic.
-- [X] Shortlisted artists based on real bridal work.
-- [X] Checked photographs and videos in different lighting.
-- [X] Discussed your skin type, sensitivities and allergies.
-- [X] Scheduled a makeup trial.
-- [X] Shared your outfit and jewellery references.
-- [X] Discussed HD, airbrush or traditional makeup options.
-- [X] Confirmed hair, draping, lashes and body makeup inclusions.
-- [X] Finalised the package price and additional charges.
-- [X] Confirmed the artist, team and getting-ready timeline.
-- [X] Understood the cancellation and rescheduling policy.
-- [X] Prepared a small bridal touch-up kit.
-
-## Find the right makeup artist for your wedding with Melsta
-
-Your wedding look deserves more than a last-minute Instagram search.
-
-> At Melsta, you can explore makeup professionals, compare their profiles, prices, ratings and experience, and find someone who matches your occasion and preferences.
-
-> Whether you’re planning a winter wedding, an intimate ceremony or a full-fledged wedding celebration, take your time, explore your options and book with confidence.
-
-Because your wedding day is not the day to be wondering whether your makeup artist understood the assignment.
-
-Explore makeup artists on Melsta Studio and start planning your bridal look.
-
-[Book your makeup artist with Melsta Studio →](https://app.melsta.studio/user/select-occasion/event-occasion)
-
-
-
-
+Part 2 is coming soon.
