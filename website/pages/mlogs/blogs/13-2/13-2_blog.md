@@ -2,9 +2,9 @@
 
 ### The Wedding Makeup Checklist You Need: 7 Things Every Bride Should Consider Before Booking a Makeup Artist
 
-*Part 1 of 2 · Choosing and booking your makeup artist.*
+<span class="subtitle">Part 1 of 2 · Choosing and booking your makeup artist.</span>
 
----
+<hr class="divider">
 
 Still looking for your makeup artist? Part 1 covers your bridal look, the trial, pricing and booking terms.
 
@@ -14,11 +14,11 @@ Still looking for your makeup artist? Part 1 covers your bridal look, the trial,
 
 ### Winter Bridal Makeup: 7 Things to Get Right Before Your Wedding Day
 
-*Because the booking is done. Now comes the actual glam.*
+<span class="subtitle">Because the booking is done. Now comes the actual glam.</span>
 
-*Part 2 of 2 ·*
+<span class="subtitle">Part 2 of 2 ·</span>
 
----
+<hr class="divider">
 
 You've shortlisted your makeup artist, finalised your look, had your trial and paid the booking advance.
 
