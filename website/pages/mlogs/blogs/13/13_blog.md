@@ -2,11 +2,11 @@
 
 ### The Wedding Makeup Checklist You Need: 7 Things Every Bride Should Consider Before Booking a Makeup Artist
 
-*Because your wedding makeup deserves more than a last-minute Instagram search.*
+<span class="subtitle">Because your wedding makeup deserves more than a last-minute Instagram search.</span>
 
-*Part 1 of a 2 Part Series*
+<span class="subtitle">Part 1 of a 2 Part Series</span>
 
----
+<hr class="divider">
 
 Let's be honest. Wedding planning comes with 847 (and counting!) decisions, and choosing your makeup artist somehow becomes one of the biggest ones.
 
@@ -153,7 +153,7 @@ Your bridal look is waiting.
 
 ### Winter Bridal Makeup: 7 Things to Get Right Before Your Wedding Day
 
----
+<hr class="divider">
 
 Already booked your artist? Part 2 covers winter skin prep, venue lighting, your getting-ready timeline and a touch-up kit.
 
