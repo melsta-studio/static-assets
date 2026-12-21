@@ -6,15 +6,15 @@
 
 *Part 1 of a 2 Part Series*
 
-(Cover image: Pinterest, glam_by_neet, Royal red bride with pop of golden shimmer and smudged liner look.)
+---
 
 Let's be honest. Wedding planning comes with 847 (and counting!) decisions, and choosing your makeup artist somehow becomes one of the biggest ones.
 
 You've saved Pinterest references, stalked Instagram profiles, sent screenshots to your friends, and probably changed your mind about your bridal look at least three times.
 
-<u>Then comes the real struggle:</u> finding an artist whose work you love, whose prices fit your budget and who's actually available on your wedding date.
+<mark>Then comes the real struggle:</mark> finding an artist whose work you love, whose prices fit your budget and who's actually available on your wedding date.
 
-This is exactly where the search can get overwhelming. But before you pay that booking advance, <u>here are seven things worth checking.</u>
+This is exactly where the search can get overwhelming. But before you pay that booking advance, <mark>here are seven things worth checking.</mark>
 
 ## Know the look you're actually going for
 
@@ -32,7 +32,7 @@ Some looks worth exploring that are trending big this season:
 
 <img src="https://raw.githubusercontent.com/melsta-studio/static-assets/refs/heads/main/website/pages/mlogs/blogs/13/images/mlog13_img3.png" alt="Collage of five bridal makeup looks">
 
-(Source: left to right: Ananya Pandey, Kendall Jenner, Dhivya Shree Pinterest: dhivyasrii, Deepika Padukone, Pinterest)
+<span class="source">(Source: left to right: Ananya Pandey, Kendall Jenner, Dhivya Shree Pinterest: dhivyasrii, Deepika Padukone, Pinterest)</span>
 
 Save your references, but remember: <mark>what looks beautiful on someone else might need a little tweaking to work for you.</mark>
 
@@ -86,7 +86,7 @@ Ask your artist what they'd recommend for you and why. And don't just pick the m
 
 <img src="https://raw.githubusercontent.com/melsta-studio/static-assets/refs/heads/main/website/pages/mlogs/blogs/13/images/mlog13_img6.png" alt="Bride wearing a green maang tikka, necklace and earrings">
 
-(Model: Ridha, Photography credit: Valluva Akash)
+<span class="source">(Model: Ridha, Photography credit: Valluva Akash)</span>
 
 Your makeup, jewellery, hairstyle and outfit should <mark>feel like one complete look.</mark> A pastel reception outfit might call for something very different from a heavily embroidered red lehenga.
 
@@ -153,4 +153,8 @@ Your bridal look is waiting.
 
 ### Winter Bridal Makeup: 7 Things to Get Right Before Your Wedding Day
 
-Part 2 is coming soon.
+---
+
+Already booked your artist? Part 2 covers winter skin prep, venue lighting, your getting-ready timeline and a touch-up kit.
+
+[Read Part 2: Before your wedding day →](/mlogs/winter-bridal-makeup-prep)
