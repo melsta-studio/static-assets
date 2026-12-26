@@ -88,7 +88,7 @@ According to **Melmua's professional hair stylists**, using expensive tools alon
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/melmua/static-assets/main/website/pages/mlogs/blogs/8/images/mlog8_img4.jpg" alt="Professional Hair Dryer" style="max-width:100%;border-radius:12px;">
+<img src="https://raw.githubusercontent.com/melsta-studio/static-assets/main/website/pages/mlogs/blogs/8/images/mlog8_img4.jpg" alt="Professional Hair Dryer" style="max-width:100%;border-radius:12px;">
 
 *Fast drying with controlled airflow reduces styling time and minimizes heat damage.*
 
@@ -124,7 +124,7 @@ Always direct airflow downward along the hair shaft to reduce frizz and increase
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/melmua/static-assets/main/website/pages/mlogs/blogs/8/images/mlog8_img1.jpg" alt="Professional Flat Iron" style="max-width:100%;border-radius:12px;">
+<img src="https://raw.githubusercontent.com/melsta-studio/static-assets/main/website/pages/mlogs/blogs/8/images/mlog8_img1.jpg" alt="Professional Flat Iron" style="max-width:100%;border-radius:12px;">
 
 *Modern ceramic flat irons can straighten, wave, and curl depending on your technique.*
 
@@ -190,7 +190,7 @@ Wrap hair away from the face for a softer, more modern finish and allow curls to
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/melmua/static-assets/main/website/pages/mlogs/blogs/8/images/mlog8_img2.jpg" alt="Hair Brushes" style="max-width:100%;border-radius:12px;">
+<img src="https://raw.githubusercontent.com/melsta-studio/static-assets/main/website/pages/mlogs/blogs/8/images/mlog8_img2.jpg" alt="Hair Brushes" style="max-width:100%;border-radius:12px;">
 
 *Different brushes create different finishes—from smooth blowouts to maximum volume.*
 
@@ -237,7 +237,7 @@ Choose a larger round brush for longer hair and a smaller brush for shorter styl
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/melmua/static-assets/main/website/pages/mlogs/blogs/8/images/mlog8_img3.jpg" alt="Hair Styling Accessories" style="max-width:100%;border-radius:12px;">
+<img src="https://raw.githubusercontent.com/melsta-studio/static-assets/main/website/pages/mlogs/blogs/8/images/mlog8_img3.jpg" alt="Hair Styling Accessories" style="max-width:100%;border-radius:12px;">
 
 *Supporting tools make styling easier while improving longevity and reducing heat exposure.*
 

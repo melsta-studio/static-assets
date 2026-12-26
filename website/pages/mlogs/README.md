@@ -63,7 +63,7 @@ Your content here in any valid Markdown format...
 
 ### Images in Blog
 
-![Image Description](https://raw.githubusercontent.com/melmua/static-assets/main/website/pages/mlogs/blogs/<blog-id>/images/your-image.png)
+![Image Description](https://raw.githubusercontent.com/melsta-studio/static-assets/main/website/pages/mlogs/blogs/<blog-id>/images/your-image.png)
 
 ```
 
@@ -80,13 +80,13 @@ Your content here in any valid Markdown format...
    - Use meaningful names for images (e.g., `product-comparison.png`, `tutorial-step1.png`)
    - Always use GitHub raw URLs in markdown:
      ```
-     https://raw.githubusercontent.com/melmua/static-assets/main/website/pages/mlogs/blogs/<blog-id>/images/your-image.png
+     https://raw.githubusercontent.com/melsta-studio/static-assets/main/website/pages/mlogs/blogs/<blog-id>/images/your-image.png
      ```
 
 3. Author profile picture (if new author):
    - Name format: `author-name.png`
    - Location: `authors/`
-   - URL format in JSON: `https://raw.githubusercontent.com/melmua/static-assets/main/website/pages/mlogs/authors/author-name.png`
+   - URL format in JSON: `https://raw.githubusercontent.com/melsta-studio/static-assets/main/website/pages/mlogs/authors/author-name.png`
 
 ### 5. Update mlogs.json
 
@@ -104,9 +104,9 @@ Add a new entry to the `blogItems` array in `mlogs.json`:
     "keyword4"
   ],
   "author": "Author Name",
-  "authorProfilePic": "https://raw.githubusercontent.com/melmua/static-assets/main/website/pages/mlogs/authors/author-name.png",
+  "authorProfilePic": "https://raw.githubusercontent.com/melsta-studio/static-assets/main/website/pages/mlogs/authors/author-name.png",
   "lastUpdatedAt": "YYYY-MM-DDThh:mm:ssZ",
-  "blogContent": "https://raw.githubusercontent.com/melmua/static-assets/main/website/pages/mlogs/blogs/<blog-id>/<blog-id>_blog.md",
+  "blogContent": "https://raw.githubusercontent.com/melsta-studio/static-assets/main/website/pages/mlogs/blogs/<blog-id>/<blog-id>_blog.md",
   "readingTime": <estimated-minutes>,
   "category": {
     "main": "<main-category>",

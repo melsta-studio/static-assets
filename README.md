@@ -16,5 +16,5 @@ If you wish to contribute or suggest changes, feel free to open an issue or subm
 
 ---
 
-**Maintained by:** [ARG Team](https://github.com/melmua)
+**Maintained by:** [ARG Team](https://github.com/melsta-studio)
 
