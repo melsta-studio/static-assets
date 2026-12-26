@@ -1,6 +1,32 @@
 {
   "blogItems": [
     {
+      "id": "14",
+      "title": "Makeup Artist Prices in Bangalore: Bridal, Party and Event Makeup Costs",
+      "thumbnailUrl": "https://raw.githubusercontent.com/melsta-studio/static-assets/refs/heads/main/website/pages/mlogs/blogs/14/images/14_thumbnail.jpg",
+      "searchKeywords": [
+        "Makeup artist cost in Bangalore",
+        "Bridal makeup artist Bangalore",
+        "Party makeup artist Bangalore",
+        "Makeup packages Bangalore",
+        "Wedding makeup prices",
+        "Professional makeup artist Bangalore",
+        "Makeup artist booking Bangalore"
+      ],
+      "author": "Melsta Editorial Desk",
+      "authorProfilePic": "https://raw.githubusercontent.com/melsta-studio/static-assets/refs/heads/main/website/pages/mlogs/authors/melsta-avatar.png",
+      "lastUpdatedAt": "2026-12-25T12:00:00Z",
+      "blogContent": "https://raw.githubusercontent.com/melsta-studio/static-assets/refs/heads/main/website/pages/mlogs/blogs/14/14_blog.md",
+      "readingTime": 5,
+      "category": {
+        "main": "beauty-tutorials",
+        "sub": "Makeup Basics"
+      },
+      "excerpt": "Planning to book a makeup artist in Bangalore? Understand bridal, party and event makeup pricing, package inclusions, trials and how to find the right artist for your budget.",
+      "layout": "planner",
+      "slug": "makeup-artist-cost-in-bangalore"
+    },
+    {
       "id": "13-2",
       "title": "Winter Bridal Makeup: 7 Things to Get Right Before Your Wedding Day",
       "thumbnailUrl": "https://raw.githubusercontent.com/melsta-studio/static-assets/refs/heads/main/website/pages/mlogs/blogs/13-2/images/13-2_thumbnail.jpg",
