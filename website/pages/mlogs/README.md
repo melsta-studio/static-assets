@@ -1,3 +1,11 @@
+> [!IMPORTANT]
+> **Mlogs have moved. Do not add or edit them here.** The website no longer reads this folder, so a
+> change made here will not appear on the site.
+>
+> Add and edit mlogs in the `core` repo instead, in
+> [`apps/packages/content/mlogs`](https://github.com/melsta-studio/core/tree/main/apps/packages/content/mlogs).
+> The steps are in its README. This folder is kept only so that old links keep working.
+
 # Melmua Blog Management
 
 This directory contains the blog posts and related assets for the Melmua website. Follow these instructions to add a new blog post.
