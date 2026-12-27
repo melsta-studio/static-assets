@@ -1,3 +1,12 @@
+> [!IMPORTANT]
+> **Website content is moving to the `core` repo**, in
+> [`apps/packages/content`](https://github.com/melsta-studio/core/tree/main/apps/packages/content).
+>
+> - **Mlogs:** add and edit them only in `core`.
+> - **FAQs, privacy policy, terms and shipping policy:** the website reads them from `core`, but the
+>   apps still read them from here. Make each edit in both repos.
+> - **Testimonials and the voice file:** still only here.
+
 ## 🌐 Usage
 
 All files in this repository are intended to be served as static public assets. They can be used by:
